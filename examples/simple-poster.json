@@ -1,0 +1,63 @@
+{
+  "document": {
+    "name": "Simple Poster",
+    "width": 1200,
+    "height": 1600,
+    "resolution": 150,
+    "background": "#F4F1EA"
+  },
+  "save_as": "/tmp/simple-poster.psd",
+  "layers": [
+    {
+      "type": "rect",
+      "name": "Accent Block",
+      "x": 96,
+      "y": 96,
+      "w": 240,
+      "h": 24,
+      "color": "#2F6F73"
+    },
+    {
+      "type": "text",
+      "name": "Title",
+      "text": "Layered Poster",
+      "x": 96,
+      "y": 260,
+      "size": 82,
+      "color": "#1F2933"
+    },
+    {
+      "type": "text",
+      "name": "Subtitle",
+      "text": "Generated from a JSON layer spec",
+      "x": 100,
+      "y": 360,
+      "size": 34,
+      "color": "#50616B"
+    },
+    {
+      "type": "group",
+      "name": "Footer",
+      "children": [
+        {
+          "type": "rect",
+          "name": "Footer Rule",
+          "x": 96,
+          "y": 1390,
+          "w": 1008,
+          "h": 2,
+          "color": "#B7A57A"
+        },
+        {
+          "type": "text",
+          "name": "Footer Text",
+          "text": "PS Control Bridge",
+          "x": 96,
+          "y": 1450,
+          "size": 28,
+          "color": "#1F2933"
+        }
+      ]
+    }
+  ]
+}

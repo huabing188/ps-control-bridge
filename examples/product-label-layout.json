@@ -1,0 +1,72 @@
+{
+  "document": {
+    "name": "Product Label Layout",
+    "width": 1800,
+    "height": 1200,
+    "resolution": 150,
+    "background": "#FBFAF6"
+  },
+  "save_as": "/tmp/product-label-layout.psd",
+  "layers": [
+    {
+      "type": "rect",
+      "name": "Label Panel",
+      "x": 220,
+      "y": 160,
+      "w": 1360,
+      "h": 880,
+      "color": "#ECE6DA"
+    },
+    {
+      "type": "path-fill",
+      "name": "Soft Badge",
+      "color": "#315C63",
+      "opacity": 100,
+      "points": [
+        [760, 300],
+        [1040, 300],
+        [1120, 420],
+        [1040, 540],
+        [760, 540],
+        [680, 420]
+      ]
+    },
+    {
+      "type": "text",
+      "name": "Brand Name",
+      "text": "OPEN LABEL",
+      "x": 690,
+      "y": 430,
+      "size": 64,
+      "color": "#FFFFFF",
+      "justification": "center"
+    },
+    {
+      "type": "text",
+      "name": "Product Description",
+      "text": "Editable Photoshop layout from structured JSON",
+      "x": 520,
+      "y": 680,
+      "size": 42,
+      "color": "#24343A"
+    },
+    {
+      "type": "rect",
+      "name": "Bottom Rule",
+      "x": 520,
+      "y": 790,
+      "w": 760,
+      "h": 6,
+      "color": "#C7A660"
+    },
+    {
+      "type": "text",
+      "name": "Small Print",
+      "text": "Sample only. No brand assets included.",
+      "x": 520,
+      "y": 865,
+      "size": 28,
+      "color": "#5A686E"
+    }
+  ]
+}
